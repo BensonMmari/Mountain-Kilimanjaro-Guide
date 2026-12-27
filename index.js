@@ -28,4 +28,17 @@ const  messageOfYes = () =>{
 yesBtn.addEventListener("click", messageOfYes);
 noBtn.addEventListener("click", messageOfNo);
 
-const menuBtn = document.querySelector(".home")
+const menuButton = document.getElementById("menu");
+const headLinks = document.getElementById("head-links");
+
+const toggleSidebarMenu = () =>{
+    if (headLinks.classList.contains("show")){
+        headLinks.classList.remove("show");
+        menuButton.textContent = "☰";
+    } else {
+        headLinks.classList.add("show");
+        menuButton.textContent = "X";
+
+    }
+}
+menuButton.addEventListener("click", toggleSidebarMenu);
