@@ -52,7 +52,11 @@ body {
 a{
     text-decoration: none;
     font-size: 1.5rem;
+<<<<<<< HEAD
     color: rgb(19, 19, 46);
+=======
+    color: hsl(240, 42%, 13%);
+>>>>>>> 0917d97 (Initial commit)
 }
 
 a:active{
