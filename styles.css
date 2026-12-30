@@ -32,9 +32,6 @@ body {
     z-index: 1;
 }
 
-#menu {
-    display: none;
-}
 
 #head-links{
     display: flex;
@@ -358,6 +355,7 @@ button{
     padding-top: 100%;
     padding-bottom: 0px;
 }
+
 #journey {
     height: 1800px;
 }

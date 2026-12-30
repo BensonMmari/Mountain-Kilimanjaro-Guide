@@ -30,14 +30,16 @@ noBtn.addEventListener("click", messageOfNo);
 
 const menuButton = document.getElementById("menu");
 const headLinks = document.getElementById("head-links");
-
+const topBar = document.getElementById("top-bar");
 const toggleSidebarMenu = () =>{
     if (headLinks.classList.contains("show")){
         headLinks.classList.remove("show");
+        topBar.style.backgroundColor = "transparent";
         menuButton.textContent = "☰";
     } else {
         headLinks.classList.add("show");
         menuButton.textContent = "X";
+        topBar.style.backgroundColor = "hsla(0, 0%, 100%, 0.62)";
 
     }
 }
